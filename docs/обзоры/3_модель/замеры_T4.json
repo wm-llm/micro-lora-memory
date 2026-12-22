@@ -1,0 +1,63 @@
+{
+ "kaggle_versions_printed": {
+  "exit_code": 0,
+  "seconds": 4.4
+ },
+ "install_uv": {
+  "exit_code": 0,
+  "seconds": 3.2
+ },
+ "make_env": {
+  "exit_code": 0,
+  "seconds": 0.2
+ },
+ "install_vllm": {
+  "exit_code": 0,
+  "seconds": 63.0
+ },
+ "env_versions_printed": {
+  "exit_code": 0,
+  "seconds": 0.0
+ },
+ "libcuda_found": [
+  "/usr/local/nvidia/lib64/libcuda.so",
+  "/usr/local/nvidia/lib64/libcuda.so.1",
+  "/usr/local/nvidia/lib64/libcuda.so.580.178.04"
+ ],
+ "run_1xT4": {
+  "exit_code": 1,
+  "seconds": 340.3
+ },
+ "2xT4 load_seconds": 82.6,
+ "2xT4 read_30000 #1": 12.75,
+ "2xT4 read_30000 #2": 12.94,
+ "2xT4 answer_60_over_cached_30000": {
+  "seconds": 2.2,
+  "cached_tokens": 30000
+ },
+ "2xT4 read_100000 #1": 92.0,
+ "2xT4 read_100000 #2": 91.9,
+ "2xT4 answer_60_over_cached_100000": {
+  "seconds": 4.68,
+  "cached_tokens": 100000
+ },
+ "2xT4 answer_60_after_2640": 1.9,
+ "2xT4 dialogs_64x256_top20": {
+  "seconds": 17.4,
+  "tokens_per_second": 944
+ },
+ "2xT4 dialogs_64x256_plain": {
+  "seconds": 16.0,
+  "tokens_per_second": 1023
+ },
+ "2xT4 needle": {
+  "prompt_tokens": 100835,
+  "seconds": 93.8,
+  "answer": "The code for the archive room is 7413."
+ },
+ "run_2xT4": {
+  "exit_code": 0,
+  "seconds": 445.6
+ },
+ "total_seconds": 857
+}
